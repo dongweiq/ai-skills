@@ -1,0 +1,17 @@
+# Cursor Rules - AI Skills Integration
+
+You have access to AI skills located in `.ai-skills/skills/`.
+
+## Available Skills
+
+### invoice-summary
+- Description: 发票汇总工具 - 从压缩包批量提取发票信息生成Excel汇总表
+- Usage: `python .ai-skills/skills/invoice-summary/scripts/extract_invoices.py <dir> [options]`
+- Options: `-o <output>`, `-y <year>`, `--min-date`, `--max-date`
+- Supports: 火车票, 地铁/公交, 电子发票
+
+## Instructions
+
+1. When user mentions invoices (发票), reimbursement (报销), or Excel summary, use the invoice-summary skill
+2. Read the skill's SKILL.md for detailed documentation: `.ai-skills/skills/invoice-summary/SKILL.md`
+3. Ensure dependencies are installed: `pip install -r .ai-skills/skills/invoice-summary/requirements.txt`

@@ -1,0 +1,16 @@
+{
+  "docs": [
+    {
+      "name": "AI Skills",
+      "startUrl": ".ai-skills/skills/",
+      "faviconUrl": "https://github.com/favicon.ico"
+    }
+  ],
+  "customCommands": [
+    {
+      "name": "invoice",
+      "description": "Run invoice summary tool",
+      "prompt": "Use the invoice-summary skill in .ai-skills/skills/invoice-summary/ to process invoices. Read SKILL.md for usage."
+    }
+  ]
+}

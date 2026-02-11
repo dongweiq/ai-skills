@@ -1,0 +1,10 @@
+# Windsurf Rules - AI Skills
+
+Available skills are documented in `.ai-skills/skills/*/SKILL.md`
+
+## Skills Directory
+
+- invoice-summary: 发票汇总工具 (Python)
+  Usage: python .ai-skills/skills/invoice-summary/scripts/extract_invoices.py <dir>
+
+When user asks about invoices or reimbursement, check the skill documentation first.

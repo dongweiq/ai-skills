@@ -1,0 +1,9 @@
+# Cline Rules - AI Skills
+
+Read `.ai-skills/skills/*/SKILL.md` for available tools and their usage.
+
+## Skills
+
+- invoice-summary: 发票汇总工具
+  Path: .ai-skills/skills/invoice-summary/
+  Run: python scripts/extract_invoices.py <dir>

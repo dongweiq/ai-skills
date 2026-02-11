@@ -1,0 +1,9 @@
+# Aider Configuration - AI Skills
+
+# Read skill documentation for available tools
+read:
+  - .ai-skills/skills/*/SKILL.md
+  - .ai-skills/skills/*/README.md
+
+# Add skills directory to context
+auto-commits: true

@@ -1,0 +1,29 @@
+# Project Skills
+
+This project has access to AI skills in `.ai-skills/skills/`.
+
+## Available Skills
+
+### invoice-summary (发票汇总工具)
+
+从发票压缩包批量提取信息生成Excel汇总表。
+
+**Usage:**
+```bash
+python .ai-skills/skills/invoice-summary/scripts/extract_invoices.py <发票目录> [options]
+```
+
+**Options:**
+- `-o, --output` - 输出目录
+- `-y, --year` - 只保留指定年份
+- `--min-date` - 最小日期 (YYYY-MM-DD)
+- `--max-date` - 最大日期 (YYYY-MM-DD)
+
+**Example:**
+```bash
+python .ai-skills/skills/invoice-summary/scripts/extract_invoices.py ./invoices -y 2026
+```
+
+---
+
+When the user asks about invoices, reimbursement, or 发票/报销, use this skill.
